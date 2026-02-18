@@ -1,0 +1,23 @@
+FLOW TECH IRRIGATION — ANDROID ONLY (NATIVE KOTLIN, NO HTML)
+
+What this is:
+- Real Android app (Kotlin + Jetpack Compose)
+- Reliable local storage: Room (SQLite)
+- No web view, no HTML, no plugins
+- You can build an APK in Android Studio and install it
+
+How to build & install:
+1) Install Android Studio on a Windows/Mac computer
+2) Open this folder (FlowTechIrrigation) in Android Studio
+3) Let it sync Gradle (downloads dependencies)
+4) Build → Build Bundle(s) / APK(s) → Build APK(s)
+5) Copy the APK to your Android phone and install
+
+Notes:
+- Data saves in SQLite on the device, so it won’t randomly disappear like browser storage can.
+- This project keeps the same “card” feel and status-color borders.
+
+
+Backup feature added:
+- Export Backup creates a .json file you can save anywhere (Downloads/Drive)
+- Import Backup restores reports from a .json file
